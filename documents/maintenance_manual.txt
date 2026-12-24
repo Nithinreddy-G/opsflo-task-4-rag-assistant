@@ -1,0 +1,7 @@
+Conveyor belt inspection and maintenance
+
+Before inspection, stop the conveyor and isolate its energy source according to the site's lockout procedure. Check belt tension and look along the belt for fraying, cracks, or uneven wear. A belt that is too loose can slip; a belt that is too tight can overload bearings and the drive.
+
+Inspect rollers and pulleys for visible damage, buildup, or poor alignment. Confirm fasteners are secure and that guards are in place before returning the conveyor to service. Record defects and arrange repair by qualified maintenance staff. Do not reach into a moving conveyor.
+
+Preventive inspections should follow the equipment manufacturer's schedule and the site's maintenance plan. Record the date, equipment identifier, observed condition, and action taken.

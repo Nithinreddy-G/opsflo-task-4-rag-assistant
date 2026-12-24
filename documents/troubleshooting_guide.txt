@@ -1,0 +1,7 @@
+Common conveyor and sensor problems
+
+Unusual conveyor vibration can be associated with incorrect belt tension, misaligned rollers or pulleys, loose mounting hardware, damaged rollers, or material buildup. Stop and isolate the equipment before inspecting it. Check belt tracking and roller alignment, remove buildup only under the approved safe-work procedure, and report damaged components for repair.
+
+If a temperature sensor is not responding, record the equipment identifier and observed display or alarm. A qualified technician should inspect the sensor connection, power supply, and instrument condition using the approved maintenance procedure. Do not bypass the sensor or its protective controls.
+
+If equipment has stopped because of severe overheating, leave it stopped and follow the site's escalation and isolation procedures. The available information does not identify a universal reset or restart procedure; a qualified technician must inspect the equipment and determine whether it is safe to return to service.

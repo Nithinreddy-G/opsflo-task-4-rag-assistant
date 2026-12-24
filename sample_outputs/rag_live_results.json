@@ -1,0 +1,53 @@
+[
+  {
+    "question": "What should I check if my conveyor belt is vibrating?",
+    "answer": "Check belt tracking and roller alignment, remove buildup only under the approved safe-work procedure, and report damaged components for repair.",
+    "supported": true,
+    "sources": [
+      "maintenance_manual.txt",
+      "troubleshooting_guide.txt"
+    ],
+    "retrieved_chunks": [
+      {
+        "source": "troubleshooting_guide.txt",
+        "text": "Common conveyor and sensor problems\n\nUnusual conveyor vibration can be associated with incorrect belt tension, misaligned rollers or pulleys, loose mounting hardware, damaged rollers, or material buildup. Stop and isolate the equipment before inspecting it. Check belt tracking and roller alignment, remove buildup only under the approved safe-work procedure, and report damaged components for repair.",
+        "distance": 0.19719809293746948
+      },
+      {
+        "source": "maintenance_manual.txt",
+        "text": "Conveyor belt inspection and maintenance\n\nBefore inspection, stop the conveyor and isolate its energy source according to the site's lockout procedure. Check belt tension and look along the belt for fraying, cracks, or uneven wear. A belt that is too loose can slip; a belt that is too tight can overload bearings and the drive.",
+        "distance": 0.2102193832397461
+      },
+      {
+        "source": "maintenance_manual.txt",
+        "text": "Inspect rollers and pulleys for visible damage, buildup, or poor alignment. Confirm fasteners are secure and that guards are in place before returning the conveyor to service. Record defects and arrange repair by qualified maintenance staff. Do not reach into a moving conveyor.\n\nPreventive inspections should follow the equipment manufacturer's schedule and the site's maintenance plan. Record the date, equipment identifier, observed condition, and action taken.",
+        "distance": 0.2929830551147461
+      }
+    ],
+    "created_at": "2026-12-24T10:52:35.203452Z"
+  },
+  {
+    "question": "Who invented the telephone?",
+    "answer": "The maintenance knowledge base does not provide enough information to answer.",
+    "supported": false,
+    "sources": [],
+    "retrieved_chunks": [
+      {
+        "source": "troubleshooting_guide.txt",
+        "text": "If a temperature sensor is not responding, record the equipment identifier and observed display or alarm. A qualified technician should inspect the sensor connection, power supply, and instrument condition using the approved maintenance procedure. Do not bypass the sensor or its protective controls.",
+        "distance": 0.5860946178436279
+      },
+      {
+        "source": "troubleshooting_guide.txt",
+        "text": "If equipment has stopped because of severe overheating, leave it stopped and follow the site's escalation and isolation procedures. The available information does not identify a universal reset or restart procedure; a qualified technician must inspect the equipment and determine whether it is safe to return to service.",
+        "distance": 0.5955604910850525
+      },
+      {
+        "source": "safety_procedures.txt",
+        "text": "Only trained and authorized personnel may perform repairs. Keep guards installed during operation. Never bypass an interlock or safety device to keep production running. If there is smoke, a burning smell, exposed wiring, uncontrolled movement, or an immediate risk to people, stop work, keep clear, and notify the site supervisor or qualified safety personnel.",
+        "distance": 0.6167740821838379
+      }
+    ],
+    "created_at": "2026-12-24T10:52:48.427846Z"
+  }
+]

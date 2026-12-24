@@ -1,0 +1,7 @@
+Safe maintenance work
+
+Before inspection, cleaning, or repair, stop the machine and isolate all relevant electrical, pneumatic, hydraulic, and mechanical energy sources. Apply the site's lockout and tagout procedure, then verify that hazardous energy is controlled before beginning work.
+
+Only trained and authorized personnel may perform repairs. Keep guards installed during operation. Never bypass an interlock or safety device to keep production running. If there is smoke, a burning smell, exposed wiring, uncontrolled movement, or an immediate risk to people, stop work, keep clear, and notify the site supervisor or qualified safety personnel.
+
+After work, account for tools and personnel, reinstall guards, and follow the site's procedure before restoring energy. Document the work and any remaining risk.
